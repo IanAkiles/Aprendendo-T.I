@@ -95,3 +95,9 @@ src/
 - Adicionar autenticação de alunos (Supabase Auth) para o ranking não depender de digitar o nome.
 - Code-splitting (o bundle atual é único, ~240 kB gzip — funciona bem, mas dá para otimizar com
   `React.lazy` por seção se o projeto crescer muito).
+
+## Checklist de recuperação
+
+1. Restaure `src/` de uma cópia do projeto, incluindo `src/main.tsx`. Confira se o HTML aponta para esse arquivo.
+2. Na raiz, use `npm ci` para instalar conforme `package-lock.json` e rode `npm run build` antes de tentar publicar.
+3. Faça a primeira validação sem ranking remoto. Antes de conectar uma turma real, revise as políticas do banco com dados fictícios; nunca coloque chaves privilegiadas em variáveis `VITE_*`.
